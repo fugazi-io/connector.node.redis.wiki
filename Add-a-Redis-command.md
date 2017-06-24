@@ -1,5 +1,3 @@
-# Add a Redis command
-
 Adding a command is a simple task.  
 Choose a command from the list of [redis commands](https://redis.io/commands) which isn't yet implemented (list in [the README](https://github.com/fugazi-io/connector.node.redis/blob/master/README.md)) and implement it in the same way the existing commands are implemented.
 
